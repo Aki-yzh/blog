@@ -63,7 +63,7 @@ Gunpla 和 ACG 按 `order` 升序展示。Gunpla 和论文的 `order` 在各自�
 - `publishedDate`：`YYYY-MM` 或 `YYYY-MM-DD`，例如 `2026-09-30`。只知道月份时填写 `2026-09`；留空则按 `year` 排列，不需要编造具体日期。
 - `publication`：延续现有格式，如 `(Ubicomp)Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies`。
 
-首页默认展示排序后的前 3 篇，其余可原地展开和收起；“查看全部论文”进入 About 的完整列表。以后继续添加论文，三个页面会自动同步，无需调整页面代码。
+首页默认展示排序后的前 3 篇，底部只保留一个“More publications”入口，样式与其他首页模块一致，点击直接跳转 About 的完整论文列表。About 和 Projects 始终显示完整列表。以后继续添加论文，三个页面会自动同步，无需调整页面代码。
 
 本次补入的 PathClean、mmMind、mmUbiSense、DuBCG，分别通过 [MobiCom 官方日程](https://sigmobile.org/mobicom/2026/accepted_papers_schedule.html)、[arXiv](https://arxiv.org/abs/2608.04127)、[本人 ORCID 记录](https://orcid.org/0009-0006-3342-4311)及 DOI 元数据核对。mmMind 当前按 arXiv 预印本记录，不标注未经确认的会议。Google Scholar 在本次访问中要求人机验证，因此这些新增条目不代表已完整对账 Scholar 中的所有记录。
 
