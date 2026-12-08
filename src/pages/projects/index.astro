@@ -31,6 +31,7 @@ const headings = [
 ]
 
 const publications = await getCollection('publications')
+const gitbookCover = 'https://github.com/Aki-yzh/koi/raw/main/.gitbook/assets/image.png'
 ---
 
 <PageLayout title='Projects' headings={headings} info={{ slug: '/projects', hideComment: true }}>
@@ -88,7 +89,7 @@ const publications = await getCollection('publications')
             <div class="group relative h-full overflow-hidden rounded-2xl border border-border bg-background px-4 py-2 transition-colors hover:bg-primary-foreground sm:py-3">
                 <div class="relative z-10 flex h-full items-center gap-3">
                     <div class="relative h-16 w-16 min-w-16 overflow-hidden rounded-full">
-                        <img src="https://koi.aki-yzh.cn/~gitbook/image?url=https%3A%2F%2F543430613-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F3bWtvCpvztbO7sfuA4pu%252Fuploads%252FwWDPUVxmVJSg7d7UXa31%252Fimage.png%3Falt%3Dmedia%26token%3Dd3e3b1b7-42ea-4d1d-8a57-3af4f74634b6&width=768&dpr=4&quality=100&sign=8b1dcdc8&sv=2" class="my-0 h-full w-full bg-white object-cover" alt="avatar" loading="lazy" width="80" height="80" decoding="async">
+                        <img src={gitbookCover} class="my-0 h-full w-full bg-white object-cover" alt="恋爱多是利己之物封面" loading="lazy" width="80" height="80" decoding="async">
                         <div class="absolute start-0 top-0 h-full w-full">
                             <div class="flex h-full w-full items-center justify-center rounded-full bg-foreground opacity-0 transition-opacity duration-300 ease-in-out group-hover:opacity-50">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="me-2 stroke-background">
@@ -103,7 +104,7 @@ const publications = await getCollection('publications')
                         <p class="my-0 line-clamp-1 text-xs text-muted-foreground sm:line-clamp-2"></p>
                     </div>
                 </div>
-                <img src="https://koi.aki-yzh.cn/~gitbook/image?url=https%3A%2F%2F543430613-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F3bWtvCpvztbO7sfuA4pu%252Fuploads%252FwWDPUVxmVJSg7d7UXa31%252Fimage.png%3Falt%3Dmedia%26token%3Dd3e3b1b7-42ea-4d1d-8a57-3af4f74634b6&width=768&dpr=4&quality=100&sign=8b1dcdc8&sv=2" class="absolute -start-2 top-0 z-0 my-0 h-full w-2/3 bg-white object-cover opacity-15" alt="avatar bg" loading="lazy" style="mask-image:linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 100%);ms-mask-image:-ms-linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 100%);-webkit-mask-image:-webkit-linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 100%)" width="80" height="80" decoding="async">
+                <img src={gitbookCover} class="absolute -start-2 top-0 z-0 my-0 h-full w-2/3 bg-white object-cover opacity-15" alt="" loading="lazy" aria-hidden="true" style="mask-image:linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 100%);ms-mask-image:-ms-linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 100%);-webkit-mask-image:-webkit-linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 100%)" width="80" height="80" decoding="async">
             </div>
         </a>
 
